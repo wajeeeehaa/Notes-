@@ -1,0 +1,54 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Basics for Beginners",
+      "slug": "guitar-basics-for-beginners",
+      "description": "Learn the fundamentals of guitar playing, including chords, strumming, and popular riffs. Perfect for complete beginners.",
+      "price": 29.99,
+      "instructor": "John Mayer",
+      "isFeatured": true,
+      "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 2,
+      "title": "Mastering Piano Chords",
+      "slug": "mastering-piano-chords",
+      "description": "Take your piano skills to the next level by mastering essential chords and chord progressions used in pop and jazz music.",
+      "price": 39.99,
+      "instructor": "Alicia Keys",
+      "isFeatured": false,
+      "image": "https://images.unsplash.com/photo-1513883049090-d0b7439799bf?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "title": "Electronic Music Production",
+      "slug": "electronic-music-production",
+      "description": "Dive into electronic music production using modern DAWs. Learn about beat-making, mixing, and sound design.",
+      "price": 49.99,
+      "instructor": "Deadmau5",
+      "isFeatured": true,
+      "image": "https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 4,
+      "title": "Vocal Training for Singers",
+      "slug": "vocal-training-for-singers",
+      "description": "Improve your vocal range, tone, and breath control with guided vocal exercises and performance techniques.",
+      "price": 24.99,
+      "instructor": "Ariana Grande",
+      "isFeatured": false,
+      "image": "https://images.unsplash.com/photo-1507878866276-a947ef722fee?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 5,
+      "title": "Advanced Drum Techniques",
+      "slug": "advanced-drum-techniques",
+      "description": "Learn advanced drumming techniques including fills, syncopation, and double-bass rhythms from a pro drummer.",
+      "price": 34.99,
+      "instructor": "Travis Barker",
+      "isFeatured": true,
+      "image": "https://images.unsplash.com/photo-1504805572947-34fad45aed93?auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}
