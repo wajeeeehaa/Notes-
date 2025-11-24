@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState } from `"react";
 import { cn } from "@/lib/utils"
 import { InfiniteMovingCards } from "./ui/infinite-moving-cards";
 
@@ -58,6 +58,7 @@ const MusicSchoolTestimonials = () => {
           </div>
         </div>
       </div>
+      <h2>hello</h2>
     </div>
   );
 };
